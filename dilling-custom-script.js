@@ -16,6 +16,7 @@
     dutch: "Heb je hulp nodig?",
     french: "Avez-vous besoin d'aide ?",
     italian: "Hai bisogno di aiuto?",
+    spanish: "¿Necesitas ayuda?",
     finnish: "Tarvitsetko apua?",
     polish: "Czy potrzebujesz pomocy?",
     icelandic: "Þarftu hjálp?",
@@ -40,6 +41,7 @@
     nl: "dutch",
     fr: "french",
     it: "italian",
+    es: "spanish",
     fi: "finnish",
     pl: "polish",
     is: "icelandic",
@@ -60,6 +62,8 @@
     dillingeu: "english",
     dillingde: "german",
     dillingpl: "polish",
+    dillingit: "italian",
+    dillinges: "spanish",
   };
   var EXPAND_DELAY_MS = 5000;
   var COLLAPSE_DELAY_MS = 5000;
